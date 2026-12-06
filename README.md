@@ -58,13 +58,14 @@ GUNBOND.exe                主程序
 GUNBOND_Data\              资源与托管程序集
 UnityPlayer.dll            引擎运行时
 UnityCrashHandler64.exe    崩溃上报
-如何试玩.txt                操作说明与系统介绍（建议先读）
-版本.txt                    构建版本与日期
+纯净体验.bat                用干净存档启动（不读旧进度）
 重置存档.bat                清空进度、恢复初始状态
 EULA.md                    最终用户许可协议
 PRIVACY.md                 隐私政策
 THIRD_PARTY_LICENSES.md    第三方组件许可
 ```
+
+> 包内没有单独的说明文档，操作看游戏内「操作说明」页（封面可进）。
 
 存档位置：`%USERPROFILE%\AppData\LocalLow\王鼎文\GUNBOND\`
 
@@ -78,7 +79,7 @@ THIRD_PARTY_LICENSES.md    第三方组件许可
 
 遇到 bug 或想提建议，开一个 [Issue](../../issues) 并附上：
 
-- 构建版本（见 `版本.txt`）
+- 构建版本（下载文件名里的 `v0.2gh29`，或游戏内版本串）
 - 复现步骤
 - `%USERPROFILE%\AppData\LocalLow\王鼎文\GUNBOND\Player.log`
 
